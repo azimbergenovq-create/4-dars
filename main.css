@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;}
+body{
+    padding: 100px;
+}
+.ota{
+    display: flex;
+list-style: none;
+flex-wrap: wrap;
+justify-content: center;
+gap: 70px;
+}
+.bola{
+border: 1px solid #000000;
+border-radius: 8px;
+background-color: #995db5;
+width: 240px;
+height: 240px;
+display: flex;
+padding: 8px;
+}
+.nevara{
+    box-sizing: border-box;
+border: 1px solid #000000;
+border-radius: 8px;
+background: #f7941f;
+width: 50px;
+height: 50px;
+
+}
+.bola:nth-child(1){
+    gap: 8px;
+    
+}
+.bola:nth-child(2){
+    gap: 8px;
+    flex-direction: column;
+}
+
+
+.bola:nth-child(3){
+    gap: 7px;
+    flex-wrap: wrap;
+    
+}
+.bola:nth-child(4){
+    gap: 8px;
+    gap: 39px;
+}
+.bola:nth-child(5){
+    gap: 8px;
+    
+}
+.bola:nth-child(6){
+    gap: 8px;
+    justify-content: flex-end;
+}
+.bola:nth-child(7){
+    gap: 8px;
+    justify-content: center;
+}
+.bola:nth-child(8){
+   
+    gap: 37px;
+}
+.bola:nth-child(9){
+    gap: 8px;
+   
+}
+.bola:nth-child(10){
+    gap: 8px;
+     justify-content: flex-start;
+    align-items: flex-end;
+}
+.bola:nth-child(11){
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: center;
+}
+.bola:nth-child(12){
+    gap: 25px;
+    justify-content: center;
+}
